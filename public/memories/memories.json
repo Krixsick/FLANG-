@@ -1,0 +1,12 @@
+[
+  {"id": "the-house", "prop": "house", "at": [6, -11], "title": "the house", "caption": "", "video": "memories/the-house.mp4", "photos": []},
+  {"id": "chud", "prop": "laptop", "at": [30, -26], "title": "chud", "photos": ["memories/chud-7334.jpg"]},
+  {"id": "say-cheese", "prop": "camera", "at": [14, 16], "title": "say cheese", "photos": ["memories/5814.jpg"]},
+  {"id": "gangatron", "prop": "orb", "at": [-12, -30], "title": "gangatron", "photos": ["memories/gangatron-7031.jpg"]},
+  {"id": "comfy", "prop": "orb", "at": [-5, 36], "title": "comfy?", "photos": ["memories/1238.jpg"]},
+  {"id": "that-face", "prop": "orb", "at": [36, 18], "title": "that face", "photos": ["memories/3370.jpg"]},
+  {"id": "menace", "prop": "orb", "at": [-42, -14], "title": "certified menace", "photos": ["memories/2475.jpg"]},
+  {"id": "breakfast", "prop": "orb", "at": [24, 40], "title": "breakfast of champions", "photos": ["memories/4155.jpg"]},
+  {"id": "chomp", "prop": "orb", "at": [-26, -38], "title": "chomp", "photos": ["memories/alex-6611.jpg"]},
+  {"id": "the-rizzler", "prop": "orb", "at": [42, -6], "title": "the rizzler", "photos": ["memories/rizzler-7054.jpg"]}
+]

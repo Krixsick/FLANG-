@@ -1,0 +1,8 @@
+node_modules
+dist
+dist-embed
+.vercel
+.DS_Store
+# generated only for the Claude artifact build (models packed into JS)
+src/lib/embedded-models.js
+vite.config.js.timestamp-*
